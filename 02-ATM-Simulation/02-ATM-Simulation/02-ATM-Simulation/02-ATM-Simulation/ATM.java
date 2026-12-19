@@ -9,8 +9,7 @@ public class ATM {
 
     static final String URL = "jdbc:mysql://localhost:3306/atm_management";
     static final String USER = "root";
-    static final String PASSWORD = "root";
-
+    static final String PASSWORD = "YOUR_MYSQL_PASSWORD";
     static Scanner sc = new Scanner(System.in);
 
     public static Connection connect() throws SQLException {
